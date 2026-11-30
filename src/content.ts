@@ -18,23 +18,23 @@
 export const photos = [
   {
     file: 'photos/photo1.jpg',
-    caption: 'Edit this caption... ♡',
+    caption: 'Our first convo... ♡',
   },
   {
     file: 'photos/photo2.jpg',
-    caption: 'Edit this caption... ♡',
+    caption: 'Fall for the 1st time... ♡',
   },
   {
     file: 'photos/photo3.jpg',
-    caption: 'Edit this caption... ♡',
+    caption: 'Coaching convo... ♡',
   },
   {
     file: 'photos/photo4.jpg',
-    caption: 'Edit this caption... ♡',
+    caption: '3rd nov... ♡',
   },
   {
     file: 'photos/photo5.jpg',
-    caption: 'Edit this caption... ♡',
+    caption: 'Fell harder... ♡',
   },
 ];
 
@@ -57,7 +57,7 @@ export const copy = {
   opening: {
     title: 'To my favourite person...',
     subtitle: 'I made a little something for you.',
-    button: 'Open this little world ♡',
+    button: 'Open our little world ♡',
   },
   scrapbook: {
     heading: 'Five little pieces of my favourite story.',
